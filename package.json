@@ -1,0 +1,16 @@
+{
+  "name": "backend-node-express",
+  "version": "1.0.0",
+  "description": "learning express and node ",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "author": "Akhil Krishna",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
